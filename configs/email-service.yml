@@ -1,4 +1,8 @@
 spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://127.0.0.1:5432/db_emails}
+    username: ${SPRING_DATASOURCE_USERNAME:sa-email-service}
+    password: ${SPRING_DATASOURCE_PASSWORD:email-service-local}
   session:
     store-type: none
   rabbitmq:
